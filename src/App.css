@@ -1,0 +1,83 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", cursive;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+}
+
+/* App wrapper */
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Heading */
+h1 {
+  color: #ff4d6d;
+  margin-bottom: 20px;
+}
+
+/* 🔥 Cards Grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+
+  max-width: 900px;   /* 👈 center control */
+  margin: auto;       /* 👈 center align */
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  border: 2px solid #ff4d6d;
+  box-shadow: 5px 5px 0px #ff4d6d;
+
+  transition: 0.2s;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Author */
+.Author {
+  color: #ff4d6d;
+  margin-bottom: 10px;
+}
+
+/* Content */
+.content {
+  color: #333;
+}
+
+/* 🔥 Button (fixed center bottom) */
+button {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+  background: #ff3355;
+}
+
+/* 📱 Mobile responsive */
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
